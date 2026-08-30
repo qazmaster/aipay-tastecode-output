@@ -1,0 +1,83 @@
+{
+  "observedAt": "2026-08-30",
+  "source": "https://www.aipay.kz/",
+  "sourceType": "first-party website",
+  "identity": {
+    "name": "AiPay",
+    "languages": ["ru", "kk", "en"]
+  },
+  "capabilities": [
+    {
+      "id": "invoice_by_phone",
+      "summary": "Creates a Kaspi Pay invoice using the customer's phone number.",
+      "evidenceType": "first-party product statement"
+    },
+    {
+      "id": "payment_verification",
+      "summary": "Reports payment verification and payment status changes.",
+      "evidenceType": "first-party product statement"
+    },
+    {
+      "id": "webhooks",
+      "summary": "Sends payment status changes to a configured URL through webhooks.",
+      "evidenceType": "first-party product statement"
+    },
+    {
+      "id": "fiscal_receipts",
+      "summary": "Supports fiscal receipt automation through integrations with cash-register services.",
+      "evidenceType": "first-party product statement"
+    },
+    {
+      "id": "api_integrations",
+      "summary": "Provides an API for CRM, bot, booking, and other business-system integrations.",
+      "evidenceType": "first-party product statement"
+    }
+  ],
+  "productFacts": [
+    {
+      "id": "business_application",
+      "value": "AiPay identifies itself as a web-based business application for Kaspi Pay payment automation.",
+      "evidenceType": "first-party structured data"
+    },
+    {
+      "id": "supported_start_condition",
+      "value": "The official FAQ states that a business must be a Kaspi Pay client to start.",
+      "evidenceType": "first-party FAQ"
+    },
+    {
+      "id": "money_boundary",
+      "value": "The official FAQ states that AiPay does not manage withdrawals or initiate outgoing transfers.",
+      "evidenceType": "first-party FAQ"
+    }
+  ],
+  "contact": {
+    "whatsapp": "https://wa.me/77755227623",
+    "telegram": "https://t.me/DrJonah",
+    "demoBot": "https://t.me/aipay_demo_bot"
+  },
+  "destinations": [
+    {"label": "Разработчикам", "url": "https://www.aipay.kz/developers"},
+    {"label": "Блог", "url": "https://www.aipay.kz/blog"},
+    {"label": "Личный кабинет", "url": "https://cabinet.aipay.kz/login"},
+    {"label": "Документация", "url": "https://cabinet.aipay.kz/doc"},
+    {"label": "Русский", "url": "https://www.aipay.kz/"},
+    {"label": "Қазақша", "url": "https://www.aipay.kz/kk"},
+    {"label": "English", "url": "https://www.aipay.kz/en"}
+  ],
+  "legal": [
+    {"label": "Политика конфиденциальности", "url": "https://www.aipay.kz/privacy"},
+    {"label": "Условия использования", "url": "https://www.aipay.kz/terms"}
+  ],
+  "media": [
+    {
+      "url": "https://www.aipay.kz/images/dashboard.png",
+      "destination": "public/assets/official/aipay-dashboard.png",
+      "sha256": "94405d247bae88287278709e70aedac4c08cacc8a7498522aaabf4171eee78a5"
+    },
+    {
+      "url": "https://www.aipay.kz/favicon_io/apple-touch-icon.png",
+      "destination": "public/assets/official/aipay-touch-icon.png",
+      "sha256": "f5c8eab0dca20b88c1b45317b5969ec6bd7840cdd37b75dd304be061a01d3f1e"
+    }
+  ]
+}
